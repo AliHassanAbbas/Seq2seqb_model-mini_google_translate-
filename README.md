@@ -13,10 +13,10 @@ A notebook exploring an encoder–decoder sequence-to-sequence approach for a sm
 - Training and translation workflow
 
 ## Run
-Open the notebook in Jupyter or Google Colab and install the dependencies imported in its setup cells. Follow the notebook's instructions for obtaining or preparing the translation data.
+Open in Jupyter or Google Colab and install dependencies imported in setup cells. Follow the notebook's instructions for translation data.
 
 ## Scope
-An educational mini translation project, not a production machine-translation service. See the notebook for the exact dataset, vocabulary and architecture.
+An educational mini translation project, not a production machine-translation service. See the notebook for exact dataset, vocabulary and architecture.
 
 ## Author
 Ali Hassan Abbas | [GitHub](https://github.com/AliHassanAbbas)
